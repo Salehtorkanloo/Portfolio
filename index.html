@@ -1,3 +1,4 @@
+```
 <!doctype html>
 <html lang="en">
 <head>
@@ -84,29 +85,29 @@
     }
     .section-heading p { max-width: 390px; margin: 0; color: var(--muted); font-size: .98rem; }
     .accent-text { color: var(--accent); }
-.copy-toast {
-    position: fixed;
-    bottom: 30px;
-    left: 50%;
-    transform: translate(-50%, 15px);
-    padding: 12px 20px;
-    background: #222c25;
-    color: #fff;
-    border-radius: 8px;
-    font-size: .85rem;
-    opacity: 0;
-    visibility: hidden;
-    transition: all .25s ease;
-    z-index: 9999;
-    pointer-events: none;
-    white-space: nowrap;
-}
+    .copy-toast {
+      position: fixed;
+      bottom: 30px;
+      left: 50%;
+      transform: translate(-50%, 15px);
+      padding: 12px 20px;
+      background: #222c25;
+      color: #fff;
+      border-radius: 8px;
+      font-size: .85rem;
+      opacity: 0;
+      visibility: hidden;
+      transition: all .25s ease;
+      z-index: 9999;
+      pointer-events: none;
+      white-space: nowrap;
+    }
 
-.copy-toast.show {
-    opacity: 1;
-    visibility: visible;
-    transform: translate(-50%, 0);
-}
+    .copy-toast.show {
+      opacity: 1;
+      visibility: visible;
+      transform: translate(-50%, 0);
+    }
     /* Navigation */
     .site-header {
       position: sticky;
@@ -160,6 +161,28 @@
     .button svg, .nav-cta svg { width: 16px; height: 16px; }
     .menu-toggle { display: none; width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 50%; color: var(--text); background: transparent; cursor: pointer; }
 
+    .project-status {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      margin-top: 8px;
+      padding: 5px 10px;
+      border-radius: 6px;
+      background: rgba(239, 136, 72, 0.12);
+      border: 1px solid rgba(239, 136, 72, 0.3);
+      color: #EF8848;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.2px;
+    }
+
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #EF8848;
+    }
+    
     /* Hero */
     .hero { position: relative; overflow: hidden; padding-block: 76px 90px; }
     .hero::before {
@@ -200,9 +223,9 @@
       border-radius: 21px;
       isolation: isolate;
       background:
-        radial-gradient(circle at 74% 18%, rgba(239,130,82,.3), transparent 31%),
-        radial-gradient(circle at 23% 74%, rgba(108,154,129,.3), transparent 35%),
-        linear-gradient(145deg, #303b34 0%, #202a25 48%, #17201c 100%);
+              radial-gradient(circle at 74% 18%, rgba(239,130,82,.3), transparent 31%),
+              radial-gradient(circle at 23% 74%, rgba(108,154,129,.3), transparent 35%),
+              linear-gradient(145deg, #303b34 0%, #202a25 48%, #17201c 100%);
     }
     .portrait-placeholder::before, .portrait-placeholder::after { position: absolute; z-index: -1; content: ""; border: 1px solid rgba(232,237,223,.12); border-radius: 50%; }
     .portrait-placeholder::before { width: 340px; height: 340px; }
@@ -246,6 +269,7 @@
     .project-category { color: #a75d3c; font-size: .63rem; font-weight: 820; letter-spacing: .14em; text-transform: uppercase; }
     .project-status { color: #7a867c; font-size: .64rem; font-weight: 650; }
     .project-card h3 { margin: 0; color: #1d2821; font-size: clamp(1.28rem, 2vw, 1.7rem); line-height: 1.16; letter-spacing: -.045em; }
+    .project-note { margin: 7px 0 0; color: #7a867c; font-size: .72rem; line-height: 1.45; }
     .project-desc { min-height: 54px; margin: 11px 0 17px; color: #69746c; font-size: .86rem; line-height: 1.62; }
     .tech-list { display: flex; flex-wrap: wrap; gap: 7px; }
     .tech-tag { padding: 6px 9px; border: 1px solid rgba(37,53,41,.11); border-radius: 999px; color: #526156; background: rgba(45,65,50,.045); font-size: .66rem; font-weight: 700; }
@@ -281,34 +305,34 @@
     .contact-link { min-height: 68px; display: flex; align-items: center; gap: 13px; padding: 12px 14px; border: 1px solid rgba(233,240,228,.14); border-radius: 14px; background: rgba(255,255,255,.035); transition: transform .2s ease, border-color .2s ease, background .2s ease; }
     .contact-link:hover { transform: translateY(-3px); border-color: rgba(239,130,82,.56); background: rgba(255,255,255,.07); }
     .email-contact {
-    width: 100%;
-    color: inherit;
-    font: inherit;
-    text-align: left;
-    cursor: pointer;
-}
+      width: 100%;
+      color: inherit;
+      font: inherit;
+      text-align: left;
+      cursor: pointer;
+    }
     .contact-icon { display: grid; flex: 0 0 36px; width: 36px; height: 36px; place-items: center; border-radius: 10px; color: var(--accent-soft); background: rgba(239,130,82,.13); }
     .contact-icon svg { width: 17px; height: 17px; }
-.contact-link-text {
-    min-width: max-content;
-}
+    .contact-link-text {
+      min-width: max-content;
+    }
 
-.contact-link-text strong {
-    display: block;
-    font-size: .79rem;
-    font-weight: 760;
-    line-height: 1.3;
-}
+    .contact-link-text strong {
+      display: block;
+      font-size: .79rem;
+      font-weight: 760;
+      line-height: 1.3;
+    }
 
-.contact-link-text small {
-    display: block;
-    margin-top: 4px;
-    color: #a4afa5;
-    font-size: .66rem;
-    white-space: nowrap;
-    overflow: visible;
-    text-overflow: clip;
-}
+    .contact-link-text small {
+      display: block;
+      margin-top: 4px;
+      color: #a4afa5;
+      font-size: .66rem;
+      white-space: nowrap;
+      overflow: visible;
+      text-overflow: clip;
+    }
 
     /* Footer */
     .site-footer { padding: 29px 0 35px; }
@@ -391,192 +415,197 @@
   </style>
 </head>
 <body id="top">
-    <header class="site-header">
-    <div class="container nav-wrap">
-      <a class="brand" href="#top" aria-label="Saleh Torkanloo, back to top">
-        <span class="brand-mark">ST</span>
-        <span><span class="brand-name">SALEH TORKANLOO</span><span class="brand-role">Unity Developer</span></span>
-      </a>
-      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primaryNav">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-      </button>
-      <nav class="nav-links" id="primaryNav" aria-label="Primary navigation">
-        <a href="#work">Portfolio</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-        <a class="nav-cta" href="assets/resume.pdf" download="Saleh_Torkanloo_Resume.pdf">Download CV <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 17v3h16v-3"/></svg></a>
-      </nav>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="#top" aria-label="Saleh Torkanloo, back to top">
+      <span class="brand-mark">ST</span>
+      <span><span class="brand-name">SALEH TORKANLOO</span><span class="brand-role">Unity Developer</span></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primaryNav">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav-links" id="primaryNav" aria-label="Primary navigation">
+      <a href="#work">Portfolio</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-cta" href="assets/resume.pdf" download="Saleh_Torkanloo_Resume.pdf">Download CV <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 17v3h16v-3"/></svg></a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div class="hero-copy reveal">
+        <div class="availability"><span class="availability-dot" aria-hidden="true"></span> Open to permanent remote roles</div>
+        <h1 id="heroTitle"><span class="line-accent">About me</span></h1>
+        <p class="hero-lede">I’m <strong>Saleh Torkanloo</strong>, a Unity Game Developer and Gameplay Programmer with +6 shipped mobile games including "Bike to Mine" with over +400k downloads on Bazar. author of "Easy Text Popup" package on Asset Store</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work">Explore my work <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+          <!-- <a class="button button-secondary" href="mailto:salehtorkanloo904@gmail.com">Get in touch <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4 6 8 6 8-6M5 6h14v12H5z"/></svg></a> -->
+          <a class="button button-secondary" href="#contact" class="btn btn-primary">Get In Touch</a>
+        </div>
+        <div class="hero-meta" aria-label="Experience overview">
+          <div class="meta-item"><span class="meta-value">02 years</span><span class="meta-label">Professional experience</span></div>
+          <div class="meta-item"><span class="meta-value">04 years</span><span class="meta-label">Self-directed Unity work</span></div>
+          <div class="meta-item"><span class="meta-value">Unity 6</span><span class="meta-label">C# · Gameplay · Tools</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="portrait-frame">
+          <img src="assets/portrait.jpeg" alt="Portrait of Saleh Torkanloo">
+        </div>
+        <div class="visual-index">Unity and C# Developer</div>
+      </div>
     </div>
-  </header>
+  </section>
 
-  <main>
-    <section class="hero" aria-labelledby="heroTitle">
-      <div class="container hero-grid">
-        <div class="hero-copy reveal">
-          <div class="availability"><span class="availability-dot" aria-hidden="true"></span> Open to permanent remote roles</div>
-          <h1 id="heroTitle"><span class="line-accent">About me</span></h1>
-          <p class="hero-lede">I’m <strong>Saleh Torkanloo</strong>, a Unity Game Developer and Gameplay Programmer with +6 shipped mobile games including "Bike to Mine" with over +400k downloads on Bazar. author of "Easy Text Popup" package on Asset Store</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#work">Explore my work <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
-            <!-- <a class="button button-secondary" href="mailto:salehtorkanloo904@gmail.com">Get in touch <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4 6 8 6 8-6M5 6h14v12H5z"/></svg></a> -->
-            <a class="button button-secondary" href="#contact" class="btn btn-primary">Get In Touch</a>
-          </div>
-          <div class="hero-meta" aria-label="Experience overview">
-            <div class="meta-item"><span class="meta-value">02 years</span><span class="meta-label">Professional experience</span></div>
-            <div class="meta-item"><span class="meta-value">04 years</span><span class="meta-label">Self-directed Unity work</span></div>
-            <div class="meta-item"><span class="meta-value">Unity 6</span><span class="meta-label">C# · Gameplay · Tools</span></div>
-          </div>
+  <section class="section portfolio-section" id="work" aria-labelledby="workTitle">
+    <div class="container">
+      <div class="section-heading reveal">
+        <div><h2 id="workTitle">My <span class="accent-text">Portfolio.</span></h2></div>
+        <p>A selection of complete projects and focused contributions across gameplay, tools, architecture, and optimization.</p>
+      </div>
+      <div class="portfolio-toolbar reveal">
+        <div class="filter-tabs" role="tablist" aria-label="Portfolio categories">
+          <button class="filter-tab" id="tabFull" role="tab" type="button" aria-selected="true" aria-pressed="true" aria-controls="fullProjects" data-filter="full">Full Project Development</button>
+          <button class="filter-tab" id="tabGameplay" role="tab" type="button" aria-selected="false" aria-pressed="false" aria-controls="gameplayProjects" data-filter="gameplay">Gameplay Contributions</button>
         </div>
+        <!-- <span class="portfolio-count" id="portfolioCount" aria-live="polite">02 projects</span> -->
+      </div>
 
-        <div class="hero-visual reveal">
-          <div class="portrait-frame">
-             <img src="assets/portrait.jpeg" alt="Portrait of Saleh Torkanloo">
+      <!-- Full Projects -->
+      <div class="project-grid" id="fullProjects" role="tabpanel" aria-labelledby="tabFull">
+        <article class="project-card reveal">
+          <div class="project-art">
+            <img src="assets/easy-text-popup-banner.png" alt="Easy Text Popup artwork showing animated heal and damage text popups" loading="lazy" decoding="async">
+            <span class="art-number">01 / 02</span>
           </div>
-          <div class="visual-index">Unity and C# Developer</div>
+          <div class="project-content">
+            <div class="project-topline"><span class="project-category">Independent development</span><span class="project-status">2026</span></div>
+            <h3>Easy Text Popup</h3>
+            <span class="project-status">
+            <span class="status-dot"></span>
+              Pending Asset Store Approval
+            </span>
+            <p class="project-desc">A mobile-optimized Unity package for creating customizable TextMeshPro Popups. Animate their position, rotation, scale, and other properties — all in one dedicated editor window.</p>
+            <div class="tech-list"><span class="tech-tag">Unity 6</span><span class="tech-tag">C#</span><span class="tech-tag">Editor Scripting</span></div>
+            <a class="project-link" href="https://salehtorkanloo.github.io/EasyTextPopup-Docs/" target="_blank" rel="noopener noreferrer">Documentation <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            <a class="project-link" href="https://www.youtube.com/watch?v=_mxYMdDz7-U" target="_blank" rel="noopener noreferrer">Watch Teaser <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-art"><img src="assets/bike-to-mine-scene.jpeg" alt="Concept artwork for Bike To Mine" loading="lazy" decoding="async"></div>
+          <div class="project-content">
+            <div class="project-topline"><span class="project-category">Ronix Games</span><span class="project-status">2024–2025</span></div>
+            <h3>Bike To Mine</h3>
+            <p class="project-desc">Contributed to brainstorm sessions to shape gameplay ideas and technical approaches, programmed hyper-casual gameplay mechanics and UI systems, then profiled and improved mobile performance, developed fake gameplay for advertisement and marketing (Fake Ad)</p>
+            <div class="tech-list"><span class="tech-tag">Unity</span><span class="tech-tag">C#</span><span class="tech-tag">UI Systems</span><span class="tech-tag">Mobile Optimization</span></div>
+            <a class="project-link" href="https://play.google.com/store/apps/details?id=com.bobardo.BikeToMine&hl=en" target="_blank" rel="noopener noreferrer">View on Google Play <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            <a class="project-link" href="https://cafebazaar.ir/app/com.bobardo.BikeToMine" target="_blank" rel="noopener noreferrer">View on Bazar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-art"><img src="assets/bache-pooldar-scene.jpg" alt="Concept artwork representing educational mini-games" loading="lazy" decoding="async"></div>
+          <div class="project-content">
+            <div class="project-topline"><span class="project-category">Ronix Games</span><span class="project-status">2025–2026</span></div>
+            <h3>Bache Pooldar</h3>
+            <p class="project-desc">Implemented character selection, narration, mini-game mechanics, and custom level-design tools for designers.</p>
+            <div class="tech-list"><span class="tech-tag">Unity</span><span class="tech-tag">C#</span><span class="tech-tag">Mini-games</span><span class="tech-tag">Editor Tools</span></div>
+            <a class="project-link" href="https://cafebazaar.ir/app/com.bobardo.kids.academy.asar" target="_blank" rel="noopener noreferrer">View on Cafe Bazaar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-art">
+            <img src="assets/sali-engine-scene.jpeg" alt="Concept artwork for a custom grid-based game engine" loading="lazy" decoding="async">
+
+          </div>
+          <div class="project-content">
+            <div class="project-topline"><span class="project-category">Personal project</span><span class="project-status">2024</span></div>
+            <h3>SaliEngine · Snake</h3>
+            <p class="project-desc">A small custom C++ game engine built with SDL2, a custom math library using linear algebra, and a famous Snake vidoe game built with the game engine.</p>
+            <div class="tech-list"><span class="tech-tag">C++</span><span class="tech-tag">SDL2</span><span class="tech-tag">Linear Algebra</span></div>
+            <a class="project-link" href="https://github.com/Salehtorkanloo/SaliEngine_Snake" target="_blank" rel="noopener noreferrer">View on GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          </div>
+        </article>
+      </div>
+
+      <!-- Gameplay contribution -->
+      <div class="project-grid gameplay-grid" id="gameplayProjects" role="tabpanel" aria-labelledby="tabGameplay" hidden>
+
+        <article class="project-card reveal">
+          <div class="project-art"><img src="assets/tricky-brain-scene.jpeg" alt="Concept artwork for a puzzle game" loading="lazy" decoding="async"></div>
+          <div class="project-content">
+            <div class="project-topline"><span class="project-category">Ronix Games</span><span class="project-status">2024</span></div>
+            <h3>Tricky Brain Test</h3>
+            <p class="project-desc">Localized the game for Persian and English and used asset-localization tools to replace content with culturally relevant versions.</p>
+            <div class="tech-list"><span class="tech-tag">Unity</span><span class="tech-tag">Localization</span><span class="tech-tag">Asset Workflows</span></div>
+            <a class="project-link" href="https://play.google.com/store/apps/details?id=com.bobardo.jalebshod" target="_blank" rel="noopener noreferrer">View on Google Play - English version<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            <a class="project-link" href="https://cafebazaar.ir/app/com.bobardo.jalebshod" target="_blank" rel="noopener noreferrer">View on Bazar - Persian version<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-art"><img src="assets/3-Projects.jpeg" alt="Defend & Shoot" loading="lazy" decoding="async"></div>
+          <div class="project-content">
+            <div class="project-topline"><span class="project-category">Ronix Games</span><span class="project-status">2025-2026</span></div>
+            <ul class="project-list">
+              <li><h3>Defend &amp; Shoot</h3></li>
+              <li><h3>Super Hero Ready!</h3></li>
+              <li><h3>America vs AI: Robots Invasion</h3></li>
+            </ul>
+            <p class="project-desc">Owned boss-fight mechanics and enemy systems including physics based enemies across multiple projects.</p>
+            <div class="tech-list"><span class="tech-tag">Unity</span><span class="tech-tag">C#</span><span class="tech-tag">Physics</span></div>
+            <a class="project-link" href="https://play.google.com/store/apps/details?id=com.ronixgames.defend.shoot.fps" target="_blank" rel="noopener noreferrer">"Defend & Shoot" on Google Play<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            <a class="project-link" href="https://play.google.com/store/apps/details?id=com.RonixGames.Super.Hero.Ready" target="_blank" rel="noopener noreferrer">"Super Hero Ready!" on Google Play<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            <a class="project-link" href="https://play.google.com/store/apps/details?id=com.ronixgames.america.vs.ai.tower.defense" target="_blank" rel="noopener noreferrer">"America vs AI: Robots Invasion" on Google Play<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="container about-grid">
+      <div class="about-title reveal">
+        <span class="eyebrow">A little more about me</span>
+        <h2 id="aboutTitle">Efficient performance.<br><span class="accent-text">Extendible systems.</span></h2>
+        <p>I enjoy turning ideas into extendible and maintainable logics, whether that means implementing a feature, improving performance, or building a tool that makes a workflow easier for other developers.</p>
+      </div>
+      <div class="about-details reveal">
+        <p>My experience spans team-based mobile game development and independent Unity projects. I’ve worked on gameplay and UI features, custom editor windows, mini-game systems, package architecture, technical documentation, and performance optimization. I also explore engine fundamentals through C++, SDL2 and OpenGL.</p>
+        <div class="skill-groups">
+          <div class="skill-group"><h3>Programming</h3><p>C#, C++, Object-Oriented Programming</p></div>
+          <div class="skill-group"><h3>Unity Development</h3><p>Gameplay systems, UI, animation, Optimization</p></div>
+          <div class="skill-group"><h3>Tools & Architecture</h3><p>Editor scripting, reusable systems, design patterns, level-design tools</p></div>
+          <div class="skill-group"><h3>Mathematics</h3><p>Linear algebra & Trigonometry</p></div>
+        </div>
+        <div class="experience-strip">
+          <!-- <span class="experience-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4L19 6"/></svg>Permanent remote roles</span> -->
+          <span class="experience-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v18M3 12h18"/></svg>Technical documentation</span>
+          <span class="experience-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4L19 6"/></svg>AI-assisted development</span>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section class="section portfolio-section" id="work" aria-labelledby="workTitle">
-      <div class="container">
-        <div class="section-heading reveal">
-          <div><h2 id="workTitle">My <span class="accent-text">Portfolio.</span></h2></div>
-          <p>A selection of complete projects and focused contributions across gameplay, tools, architecture, and optimization.</p>
+  <section class="section contact-section" id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="contact-panel reveal">
+        <div class="contact-copy">
+          <span class="eyebrow">Ready to connect?</span>
+          <h2 id="contactTitle">Let’s bring <span class="accent-text">your ideas to life.</span></h2>
+          <p>For remote opportunities, collaboration, or questions about my Unity tools, feel free to reach out.</p>
         </div>
-        <div class="portfolio-toolbar reveal">
-          <div class="filter-tabs" role="tablist" aria-label="Portfolio categories">
-            <button class="filter-tab" id="tabFull" role="tab" type="button" aria-selected="true" aria-pressed="true" aria-controls="fullProjects" data-filter="full">Full Project Development</button>
-            <button class="filter-tab" id="tabGameplay" role="tab" type="button" aria-selected="false" aria-pressed="false" aria-controls="gameplayProjects" data-filter="gameplay">Gameplay Contributions</button>
-          </div>
-          <!-- <span class="portfolio-count" id="portfolioCount" aria-live="polite">02 projects</span> -->
-        </div>
+        <div class="contact-links">
 
-        <!-- Full Projects -->
-        <div class="project-grid" id="fullProjects" role="tabpanel" aria-labelledby="tabFull">
-          <article class="project-card reveal">
-            <div class="project-art">
-              <img src="assets/easy-text-popup-banner.png" alt="Easy Text Popup artwork showing animated heal and damage text popups" loading="lazy" decoding="async">
-              <span class="art-number">01 / 02</span>
-            </div>
-            <div class="project-content">
-              <div class="project-topline"><span class="project-category">Independent development</span><span class="project-status">2026</span></div>
-              <h3>Easy Text Popup</h3>
-              <p class="project-desc">A mobile-optimized Unity package for creating customizable TextMeshPro Popups. Animate their position, rotation, scale, and other properties — all in one dedicated editor window.</p>
-              <div class="tech-list"><span class="tech-tag">Unity 6</span><span class="tech-tag">C#</span><span class="tech-tag">Editor Scripting</span></div>
-              <a class="project-link" href="https://assetstore.unity.com/packages/slug/443834" target="_blank" rel="noopener noreferrer">View on Unity Asset Store <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-            </div>
-          </article>
-
-          <article class="project-card reveal">
-            <div class="project-art"><img src="assets/bike-to-mine-scene.jpeg" alt="Concept artwork for Bike To Mine" loading="lazy" decoding="async"></div>
-            <div class="project-content">
-              <div class="project-topline"><span class="project-category">Ronix Games</span><span class="project-status">2024–2025</span></div>
-              <h3>Bike To Mine</h3>
-              <p class="project-desc">Contributed to brainstorm sessions to shape gameplay ideas and technical approaches, programmed hyper-casual gameplay mechanics and UI systems, then profiled and improved mobile performance, developed fake gameplay for advertisement and marketing (Fake Ad)</p>
-              <div class="tech-list"><span class="tech-tag">Unity</span><span class="tech-tag">C#</span><span class="tech-tag">UI Systems</span><span class="tech-tag">Mobile Optimization</span></div>
-              <a class="project-link" href="https://play.google.com/store/apps/details?id=com.bobardo.BikeToMine&hl=en" target="_blank" rel="noopener noreferrer">View on Google Play <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-              <a class="project-link" href="https://cafebazaar.ir/app/com.bobardo.BikeToMine" target="_blank" rel="noopener noreferrer">View on Bazar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-            </div>
-          </article>
-
-            <article class="project-card reveal">
-            <div class="project-art"><img src="assets/bache-pooldar-scene.jpg" alt="Concept artwork representing educational mini-games" loading="lazy" decoding="async"></div>
-            <div class="project-content">
-              <div class="project-topline"><span class="project-category">Ronix Games</span><span class="project-status">2025–2026</span></div>
-              <h3>Bache Pooldar</h3>
-              <p class="project-desc">Implemented character selection, narration, mini-game mechanics, and custom level-design tools for designers.</p>
-              <div class="tech-list"><span class="tech-tag">Unity</span><span class="tech-tag">C#</span><span class="tech-tag">Mini-games</span><span class="tech-tag">Editor Tools</span></div>
-              <a class="project-link" href="https://cafebazaar.ir/app/com.bobardo.kids.academy.asar" target="_blank" rel="noopener noreferrer">View on Cafe Bazaar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-            </div>
-          </article>
-
-          <article class="project-card reveal">
-            <div class="project-art">
-              <img src="assets/sali-engine-scene.jpeg" alt="Concept artwork for a custom grid-based game engine" loading="lazy" decoding="async">
-              
-            </div>
-            <div class="project-content">
-              <div class="project-topline"><span class="project-category">Personal project</span><span class="project-status">2024</span></div>
-              <h3>SaliEngine · Snake</h3>
-              <p class="project-desc">A small custom C++ game engine built with SDL2, a custom math library using linear algebra, and a famous Snake vidoe game built with the game engine.</p>
-              <div class="tech-list"><span class="tech-tag">C++</span><span class="tech-tag">SDL2</span><span class="tech-tag">Linear Algebra</span></div>
-              <a class="project-link" href="https://github.com/Salehtorkanloo/SaliEngine_Snake" target="_blank" rel="noopener noreferrer">View on GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-            </div>
-          </article>
-        </div>
-
-        <!-- Gameplay contribution -->
-        <div class="project-grid gameplay-grid" id="gameplayProjects" role="tabpanel" aria-labelledby="tabGameplay" hidden>
-            
-          <article class="project-card reveal">
-            <div class="project-art"><img src="assets/tricky-brain-scene.jpeg" alt="Concept artwork for a puzzle game" loading="lazy" decoding="async"></div>
-            <div class="project-content">
-              <div class="project-topline"><span class="project-category">Ronix Games</span><span class="project-status">2024</span></div>
-              <h3>Tricky Brain Test</h3>
-              <p class="project-desc">Localized the game for Persian and English and used asset-localization tools to replace content with culturally relevant versions.</p>
-              <div class="tech-list"><span class="tech-tag">Unity</span><span class="tech-tag">Localization</span><span class="tech-tag">Asset Workflows</span></div>
-              <a class="project-link" href="https://play.google.com/store/apps/details?id=com.bobardo.jalebshod" target="_blank" rel="noopener noreferrer">View on Google Play - English version<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-              <a class="project-link" href="https://cafebazaar.ir/app/com.bobardo.jalebshod" target="_blank" rel="noopener noreferrer">View on Bazar - Persian version<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-            </div>
-          </article>      
-
-          <article class="project-card reveal">
-            <div class="project-art"><img src="assets/3-Projects.jpeg" alt="Defend & Shoot" loading="lazy" decoding="async"></div>
-            <div class="project-content">
-              <div class="project-topline"><span class="project-category">Ronix Games</span><span class="project-status">2025-2026</span></div>
-<ul class="project-list">
-    <li><h3>Defend &amp; Shoot</h3></li>
-    <li><h3>Super Hero Ready!</h3></li>
-    <li><h3>America vs AI: Robots Invasion</h3></li>
-</ul>
-              <p class="project-desc">Owned boss-fight mechanics and enemy systems including physics based enemies across multiple projects.</p>
-              <div class="tech-list"><span class="tech-tag">Unity</span><span class="tech-tag">C#</span><span class="tech-tag">Physics</span></div>
-              <a class="project-link" href="https://play.google.com/store/apps/details?id=com.ronixgames.defend.shoot.fps" target="_blank" rel="noopener noreferrer">"Defend & Shoot" on Google Play<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-              <a class="project-link" href="https://play.google.com/store/apps/details?id=com.RonixGames.Super.Hero.Ready" target="_blank" rel="noopener noreferrer">"Super Hero Ready!" on Google Play<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-              <a class="project-link" href="https://play.google.com/store/apps/details?id=com.ronixgames.america.vs.ai.tower.defense" target="_blank" rel="noopener noreferrer">"America vs AI: Robots Invasion" on Google Play<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-
-            </div>
-          </article>
- 
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="about" aria-labelledby="aboutTitle">
-      <div class="container about-grid">
-        <div class="about-title reveal">
-          <span class="eyebrow">A little more about me</span>
-          <h2 id="aboutTitle">Efficient performance.<br><span class="accent-text">Extendible systems.</span></h2>
-          <p>I enjoy turning ideas into extendible and maintainable logics, whether that means implementing a feature, improving performance, or building a tool that makes a workflow easier for other developers.</p>
-        </div>
-        <div class="about-details reveal">
-          <p>My experience spans team-based mobile game development and independent Unity projects. I’ve worked on gameplay and UI features, custom editor windows, mini-game systems, package architecture, technical documentation, and performance optimization. I also explore engine fundamentals through C++, SDL2 and OpenGL.</p>
-          <div class="skill-groups">
-            <div class="skill-group"><h3>Programming</h3><p>C#, C++, Object-Oriented Programming</p></div>
-            <div class="skill-group"><h3>Unity Development</h3><p>Gameplay systems, UI, animation, Optimization</p></div>
-            <div class="skill-group"><h3>Tools & Architecture</h3><p>Editor scripting, reusable systems, design patterns, level-design tools</p></div>
-            <div class="skill-group"><h3>Mathematics</h3><p>Linear algebra & Trigonometry</p></div>
-          </div>
-          <div class="experience-strip">
-            <!-- <span class="experience-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4L19 6"/></svg>Permanent remote roles</span> -->
-            <span class="experience-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v18M3 12h18"/></svg>Technical documentation</span>
-            <span class="experience-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4L19 6"/></svg>AI-assisted development</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section contact-section" id="contact" aria-labelledby="contactTitle">
-      <div class="container">
-        <div class="contact-panel reveal">
-          <div class="contact-copy">
-            <span class="eyebrow">Ready to connect?</span>
-            <h2 id="contactTitle">Let’s bring <span class="accent-text">your ideas to life.</span></h2>
-            <p>For remote opportunities, collaboration, or questions about my Unity tools, feel free to reach out.</p>
-          </div>
-          <div class="contact-links">
-            
-            <button type="button" class="contact-link email-contact">
+          <button type="button" class="contact-link email-contact">
     <span class="contact-icon">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
              stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
@@ -584,120 +613,122 @@
         </svg>
     </span>
 
-    <span class="contact-link-text">
+            <span class="contact-link-text">
         <strong>Email</strong>
         <small>salehtorkanloo904@gmail.com</small>
     </span>
-</button>
+          </button>
 
-<div class="copy-toast" id="copy-toast" role="status" aria-live="polite">
-    Email copied to clipboard!
-</div>
-            
-            <a class="contact-link" href="https://www.linkedin.com/in/saleh-torkanloo-36944928b/" target="_blank" rel="noopener noreferrer">
-              <span class="contact-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5.2 3.6a2.1 2.1 0 1 1 0 4.2 2.1 2.1 0 0 1 0-4.2ZM3.4 9.3H7v11.3H3.4V9.3Zm5.8 0h3.4v1.5h.1a3.7 3.7 0 0 1 3.3-1.8c3.5 0 4.1 2.3 4.1 5.2v6.4h-3.6v-5.7c0-1.4 0-3.1-1.9-3.1s-2.2 1.5-2.2 3v5.8H9.2V9.3Z"/></svg></span>
-              <span class="contact-link-text"><strong>LinkedIn</strong><small>Professional profile</small></span>
-            </a>
+          <div class="copy-toast" id="copy-toast" role="status" aria-live="polite">
+            Email copied to clipboard!
           </div>
+
+          <a class="contact-link" href="https://www.linkedin.com/in/saleh-torkanloo-36944928b/" target="_blank" rel="noopener noreferrer">
+            <span class="contact-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5.2 3.6a2.1 2.1 0 1 1 0 4.2 2.1 2.1 0 0 1 0-4.2ZM3.4 9.3H7v11.3H3.4V9.3Zm5.8 0h3.4v1.5h.1a3.7 3.7 0 0 1 3.3-1.8c3.5 0 4.1 2.3 4.1 5.2v6.4h-3.6v-5.7c0-1.4 0-3.1-1.9-3.1s-2.2 1.5-2.2 3v5.8H9.2V9.3Z"/></svg></span>
+            <span class="contact-link-text"><strong>LinkedIn</strong><small>Professional profile</small></span>
+          </a>
         </div>
       </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <span>© <span id="year">2026</span> <strong>Saleh Torkanloo.</strong> Built with HTML, CSS & JavaScript.</span>
-      <a class="back-top" href="#top">Back to top <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></a>
     </div>
-  </footer>
+  </section>
+</main>
 
-  <script>
-    (() => {
-      const header = document.querySelector('.site-header');
-      const menuToggle = document.getElementById('menuToggle');
-      const nav = document.getElementById('primaryNav');
-      const tabs = [...document.querySelectorAll('.filter-tab')];
-      const fullGrid = document.getElementById('fullProjects');
-      const gameplayGrid = document.getElementById('gameplayProjects');
-      const portfolioCount = document.getElementById('portfolioCount');
-      const year = document.getElementById('year');
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <span>© <span id="year">2026</span> <strong>Saleh Torkanloo.</strong> Built with HTML, CSS & JavaScript.</span>
+    <a class="back-top" href="#top">Back to top <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></a>
+  </div>
+</footer>
 
-      year.textContent = new Date().getFullYear();
+<script>
+  (() => {
+    const header = document.querySelector('.site-header');
+    const menuToggle = document.getElementById('menuToggle');
+    const nav = document.getElementById('primaryNav');
+    const tabs = [...document.querySelectorAll('.filter-tab')];
+    const fullGrid = document.getElementById('fullProjects');
+    const gameplayGrid = document.getElementById('gameplayProjects');
+    const portfolioCount = document.getElementById('portfolioCount');
+    const year = document.getElementById('year');
 
-      const closeMenu = () => {
-        nav.classList.remove('is-open');
-        document.body.classList.remove('menu-open');
-        menuToggle.setAttribute('aria-expanded', 'false');
-        menuToggle.setAttribute('aria-label', 'Open navigation');
-      };
+    year.textContent = new Date().getFullYear();
 
-      menuToggle.addEventListener('click', () => {
-        const open = menuToggle.getAttribute('aria-expanded') !== 'true';
-        menuToggle.setAttribute('aria-expanded', String(open));
-        menuToggle.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
-        nav.classList.toggle('is-open', open);
-        document.body.classList.toggle('menu-open', open);
+    const closeMenu = () => {
+      nav.classList.remove('is-open');
+      document.body.classList.remove('menu-open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      menuToggle.setAttribute('aria-label', 'Open navigation');
+    };
+
+    menuToggle.addEventListener('click', () => {
+      const open = menuToggle.getAttribute('aria-expanded') !== 'true';
+      menuToggle.setAttribute('aria-expanded', String(open));
+      menuToggle.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
+      nav.classList.toggle('is-open', open);
+      document.body.classList.toggle('menu-open', open);
+    });
+
+    nav.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
+    window.addEventListener('resize', () => { if (window.innerWidth > 680) closeMenu(); });
+
+    const setCategory = (category) => {
+      const isFull = category === 'full';
+      fullGrid.hidden = !isFull;
+      gameplayGrid.hidden = isFull;
+      tabs.forEach(tab => {
+        const active = tab.dataset.filter === category;
+        tab.setAttribute('aria-pressed', String(active));
+        tab.setAttribute('aria-selected', String(active));
+        tab.tabIndex = active ? 0 : -1;
       });
+      const count = isFull ? fullGrid.querySelectorAll('.project-card').length : gameplayGrid.querySelectorAll('.project-card').length;
+      portfolioCount.textContent = `${String(count).padStart(2, '0')} projects`;
+    };
+    tabs.forEach(tab => tab.addEventListener('click', () => setCategory(tab.dataset.filter)));
+    tabs.forEach((tab, index) => tab.addEventListener('keydown', event => {
+      if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+      event.preventDefault();
+      const next = tabs[(index + (event.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length];
+      next.focus();
+      setCategory(next.dataset.filter);
+    }));
 
-      nav.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
-      window.addEventListener('resize', () => { if (window.innerWidth > 680) closeMenu(); });
-
-      const setCategory = (category) => {
-        const isFull = category === 'full';
-        fullGrid.hidden = !isFull;
-        gameplayGrid.hidden = isFull;
-        tabs.forEach(tab => {
-          const active = tab.dataset.filter === category;
-          tab.setAttribute('aria-pressed', String(active));
-          tab.setAttribute('aria-selected', String(active));
-          tab.tabIndex = active ? 0 : -1;
-        });
-        const count = isFull ? fullGrid.querySelectorAll('.project-card').length : gameplayGrid.querySelectorAll('.project-card').length;
-        portfolioCount.textContent = `${String(count).padStart(2, '0')} projects`;
-      };
-      tabs.forEach(tab => tab.addEventListener('click', () => setCategory(tab.dataset.filter)));
-      tabs.forEach((tab, index) => tab.addEventListener('keydown', event => {
-        if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
-        event.preventDefault();
-        const next = tabs[(index + (event.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length];
-        next.focus();
-        setCategory(next.dataset.filter);
-      }));
-
-           const updateHeader = () => header.classList.toggle('is-scrolled', window.scrollY > 16);
-      updateHeader();
-      window.addEventListener('scroll', updateHeader, { passive: true });
+    const updateHeader = () => header.classList.toggle('is-scrolled', window.scrollY > 16);
+    updateHeader();
+    window.addEventListener('scroll', updateHeader, { passive: true });
 
 
-      // Email Copy & Toast
-      const emailContact = document.querySelector('.email-contact');
-      const copyToast = document.getElementById('copy-toast');
+    // Email Copy & Toast
+    const emailContact = document.querySelector('.email-contact');
+    const copyToast = document.getElementById('copy-toast');
 
-      let toastTimer;
+    let toastTimer;
 
-      const showCopyToast = (message) => {
-          copyToast.textContent = message;
-          copyToast.classList.add('show');
+    const showCopyToast = (message) => {
+      copyToast.textContent = message;
+      copyToast.classList.add('show');
 
-          clearTimeout(toastTimer);
+      clearTimeout(toastTimer);
 
-          toastTimer = setTimeout(() => {
-              copyToast.classList.remove('show');
-          }, 2200);
-      };
+      toastTimer = setTimeout(() => {
+        copyToast.classList.remove('show');
+      }, 2200);
+    };
 
-      emailContact.addEventListener('click', async () => {
-          const email = emailContact.querySelector('small').textContent.trim();
+    emailContact.addEventListener('click', async () => {
+      const email = emailContact.querySelector('small').textContent.trim();
 
-          try {
-              await navigator.clipboard.writeText(email);
-              showCopyToast('Email copied to clipboard!');
-          } catch (error) {
-              showCopyToast('Could not copy email. Please copy it manually.');
-          }
-      });
+      try {
+        await navigator.clipboard.writeText(email);
+        showCopyToast('Email copied to clipboard!');
+      } catch (error) {
+        showCopyToast('Could not copy email. Please copy it manually.');
+      }
+    });
 
-    })();
-  </script>
+  })();
+</script>
 </body>
 </html>
+
+```
